@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: pod-limit
+  namespace: development
+spec:
+  hard:
+    pods: 1
+    cpu: "300m"
+    memory: 300Mi
